@@ -1,5 +1,7 @@
 # Guild Chronicles — Web Downloads
 
-Public release assets for browser builds of Guild Chronicles: The Forgotten Realm.
+## V19.2
 
-Use the latest release asset `GuildChronicles-V19.2-web-build.zip` for the V19.2 Cloudflare Pages direct upload.
+[Download the production web build ZIP](https://raw.githubusercontent.com/ImHD263/GuildChronicles-Web-Downloads/main/GuildChronicles-V19.2-web-build.zip)
+
+This static build is prepared for Cloudflare Pages direct upload. The ZIP has `index.html` at its root.
