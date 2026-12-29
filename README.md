@@ -1,5 +1,13 @@
 # Guild Chronicles — Web Downloads
 
+## V19.5.1
+
+[Download the V19.5.1 Cloudflare Pages ZIP](https://raw.githubusercontent.com/ImHD263/GuildChronicles-Web-Downloads/main/GuildChronicles-V19.5.1-cloudflare-upload.zip)
+
+Prepared for direct Cloudflare Pages upload; `index.html` is at the ZIP root.
+
+SHA-256: `e6a675cd7bb1300fe789235ab70b0fe674ca27183974de775e9880a2b84447a7`
+
 ## V19.5
 
 [Download the production web build ZIP](https://raw.githubusercontent.com/ImHD263/GuildChronicles-Web-Downloads/main/GuildChronicles-V19.5-web-build.zip)
