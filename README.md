@@ -1,5 +1,13 @@
 # Guild Chronicles — Web Downloads
 
+## V19.8 Workshop and Market hotfix
+
+[Download the V19.8 Workshop and Market hotfix ZIP](https://raw.githubusercontent.com/ImHD263/GuildChronicles-Web-Downloads/main/GuildChronicles-V19.8-workshop-market-hotfix-cloudflare-upload.zip)
+
+Includes the current horizontal Workshop Enhancement filters, separated equipment artwork layout, and Market offline FIFO scheduling fix. Prepared for direct Cloudflare Pages upload; `index.html` is at the ZIP root. Built from source commit `e8aa6f0`.
+
+SHA-256: `9372db7d9b55cb8ac8e651ea43ab5d33452ca233bbd499c7f1ac0ca88f49da58`
+
 ## V19.8
 
 [Download the V19.8 Cloudflare Pages ZIP](https://raw.githubusercontent.com/ImHD263/GuildChronicles-Web-Downloads/main/GuildChronicles-V19.8-cloudflare-upload.zip)
