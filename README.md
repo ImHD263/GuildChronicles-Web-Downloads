@@ -1,5 +1,13 @@
 # Guild Chronicles — Web Downloads
 
+## V19.8 Companion Equipment and Item Art hotfix
+
+[Download the companion equipment and item art hotfix ZIP](https://raw.githubusercontent.com/ImHD263/GuildChronicles-Web-Downloads/main/GuildChronicles-V19.8-companion-equipment-art-hotfix-cloudflare-upload.zip)
+
+Fixes equipment changes for Heroes outside an active legacy expedition and gives missing catalog equipment and materials distinct pixel-art silhouettes. Prepared for Cloudflare Pages direct upload; `index.html` is at the ZIP root. Built from source commit `a70203f`.
+
+SHA-256: `db15993e43ed4902d12083180c2a3dd5209f504687c86db2b68736e38bcdfdd4`
+
 ## V19.8 Workshop and Market hotfix
 
 [Download the V19.8 Workshop and Market hotfix ZIP](https://raw.githubusercontent.com/ImHD263/GuildChronicles-Web-Downloads/main/GuildChronicles-V19.8-workshop-market-hotfix-cloudflare-upload.zip)
