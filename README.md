@@ -1,5 +1,13 @@
 # Guild Chronicles — Web Downloads
 
+## V19.8 Accessories, Vietnamese UI and stage balance
+
+[Download the Cloudflare Pages ZIP](https://raw.githubusercontent.com/ImHD263/GuildChronicles-Web-Downloads/main/GuildChronicles-V19.8-accessories-vi-balance-cloudflare-upload.zip)
+
+Enables 28 accessory recipes, fixes item artwork and class cards, expands Vietnamese translations and rebalances stages 5 and 6. Upload directly to Cloudflare Pages with `index.html` at the ZIP root. Built from source commit `2a38f3c`.
+
+SHA-256: `ca591ed9f2ae320d76a9c78ee19b279760010e4734f2b9771060a62393456c48`
+
 ## V19.8 Companion Equipment and Item Art hotfix
 
 [Download the companion equipment and item art hotfix ZIP](https://raw.githubusercontent.com/ImHD263/GuildChronicles-Web-Downloads/main/GuildChronicles-V19.8-companion-equipment-art-hotfix-cloudflare-upload.zip)
