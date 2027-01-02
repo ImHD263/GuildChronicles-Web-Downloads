@@ -1,5 +1,13 @@
 # Guild Chronicles — Web Downloads
 
+## V19.8.1 Creature art and stage balance
+
+[Download the full Cloudflare Pages ZIP](https://raw.githubusercontent.com/ImHD263/GuildChronicles-Web-Downloads/main/GuildChronicles-V19.8.1-creature-art-stage-balance-cloudflare-upload.zip)
+
+Contains the complete built web app with `index.html` at the ZIP root, updated creature art, and the Stage 4–5 balance fix. Upload directly to Cloudflare Pages. Built from source commit `5892a22`.
+
+SHA-256: `47d26cd1ee85da95b082482f8bec940d91765ab55a6b06f58ce6798dc609383f`
+
 ## V19.8 Accessories, Vietnamese UI and stage balance
 
 [Download the Cloudflare Pages ZIP](https://raw.githubusercontent.com/ImHD263/GuildChronicles-Web-Downloads/main/GuildChronicles-V19.8-accessories-vi-balance-cloudflare-upload.zip)
